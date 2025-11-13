@@ -1,0 +1,15 @@
+para detener el proceso:
+
+Remove-Item -Path ".wwebjs_auth", ".wwebjs_cache" -Recurse -Force -ErrorAction SilentlyContinue
+node index.js
+
+
+//Si en caso pide permisos:
+
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
+
+//Para actualizar
+
+npm uninstall whatsapp-web.js
+
+npm install whatsapp-web.js@latest

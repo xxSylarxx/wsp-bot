@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+
+# Sesión de WhatsApp (contiene datos de autenticación)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# QR generados (si decides guardarlos como imagen)
+qr.png
+*.qr.png
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variables de entorno (si usas .env)
+.env
+.env.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
